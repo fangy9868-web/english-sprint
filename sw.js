@@ -1,5 +1,5 @@
 // Service Worker — 离线缓存，让 PWA 断网也能用
-const CACHE = 'eng-sprint-v2';
+const CACHE = 'eng-sprint-v3';
 const ASSETS = [
   './',
   './index.html',
